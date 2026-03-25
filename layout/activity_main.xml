@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/kwotainput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Podaj kwotę w PLN"
+        android:inputType="numberDecimal"/>
+
+    <Spinner
+        android:id="@+id/danawaluta"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <Button
+        android:id="@+id/button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Przelicz"/>
+
+    <TextView
+        android:id="@+id/wynikText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Wynik pojawi się tutaj"
+        android:textSize="18sp"
+        android:paddingTop="16dp"/>
+
+    <TextView
+        android:id="@+id/dataText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Data kursu"
+        android:paddingTop="8dp"/>
+
+</LinearLayout>
